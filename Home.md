@@ -1,1 +1,1 @@
-Welcome to the Genomeanalys wiki!
+Coming soon
